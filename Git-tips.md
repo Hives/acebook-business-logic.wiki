@@ -45,7 +45,7 @@ See also: #456, #789
 
 Your team mates will love you if you write commit messages like this!
 
-I (Paul) write my commit messages in Vim, but there are other options which will be more user friendly - there are IDE plugins that help you format your commit messages, or other command line editors which are easier to use than Vi/Vim, e.g. Nano.
+I (Paul) write my commit messages in Vim which somehow magically formats everything to the right line length, but there are other options which will be more user friendly - there are IDE plugins that help you format your commit messages, or other command line editors which are easier to use than Vi/Vim, e.g. Nano.
 
 ## Branch naming conventions
 
