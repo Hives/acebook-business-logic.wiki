@@ -58,11 +58,11 @@ I've copy and pasted some of the top answer:
 > 3. Use slashes to separate parts of your branch names.
 > 4. Do not use bare numbers as leading parts.
 > 5. Avoid long descriptive names for long-lived branches.
-
+>
 > ### Group tokens
-
+>
 > Use "grouping" tokens in front of your branch names.
-
+>
 > ```
 > group1/foo
 > group2/foo
@@ -72,9 +72,9 @@ I've copy and pasted some of the top answer:
 > group1/baz
 > ```
 > The groups can be named whatever you like to match your workflow. I like to use short nouns for mine. Read on for more clarity.
-
+>
 > ### Short well-defined tokens
-
+>
 > Choose short tokens so they do not add too much noise to every one of your branch names. I use these:
 > ```
 > wip       Works in progress; stuff I know won't be finished soon
