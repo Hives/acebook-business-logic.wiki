@@ -10,7 +10,7 @@ You can only use an id once on a page, so it should refer to something unique, l
 
 ## DRY CSS
 
-When designing your CSS rules try to make them general enough that they can be re-used. For instance, our sign-up and login forms have both got `id="single_form"` which means we can reuse the same css on both elements. Nice and DRY.
+When designing your CSS rules try to make them general enough that they can be re-used. For instance, our sign-up and login forms have both got `id="single_form"` which means we can reuse the same css on both pages. Nice and DRY.
 
 If you need a certain set of elements to share some css rules but differ in other respects, put the common rules into one rule-set and apply the different rules in a separate rule-set. For instance, all our form elements have a single block of CSS applied, and then `textarea` elements have one extra rule:
 
