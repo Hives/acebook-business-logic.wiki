@@ -28,3 +28,7 @@ textarea {
   height: 150px;
 }
 ```
+
+## Flexbox
+
+Flexbox is a way of creating complex layouts in CSS. Check [this guide (CSS tricks)](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) to blow your mind.
