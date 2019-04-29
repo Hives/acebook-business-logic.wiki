@@ -6,7 +6,7 @@ At time of writing our site is not great on this, but we do at least have our me
 
 Classes and ids should also be semantic - i.e. they should describe the meaning of the page contents, rather than, for instance, appearance. This can be counterintuitive, as we use ids and classes to select elements in order to change their appearance. So you might give an element which contains a post the class of `post` for example.
 
-You can only use an id once on a page, so it should refer to something unique, like the feed or the sign-up form. Use classes to tag things which appear multiple times, like posts ora blocks containing post's authors details.
+You can only use an id once on a page, so it should refer to something unique, like the feed or the sign-up form. Use classes to tag things which appear multiple times, like posts, or the blocks containing posts' authors details.
 
 ## DRY CSS
 
