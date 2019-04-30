@@ -3,8 +3,8 @@ We were automatically generating all routes for our users and posts resources, s
 It looked like this, and reduced our number of routes from 20 to 12:
 
 ```ruby
-  resources :users, only: [:create]
-  resources :posts, only: [:index, :new, :edit, :create, :update, :destroy]
+resources :users, only: [:create]
+resources :posts, only: [:index, :new, :edit, :create, :update, :destroy]
 ```
 
 <https://rails-bestpractices.com/posts/2011/08/19/restrict-auto-generated-routes/>
