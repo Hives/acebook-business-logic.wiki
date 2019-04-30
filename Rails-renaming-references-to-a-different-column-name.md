@@ -1,0 +1,2 @@
+1. [See stackoverflow for editing existing reference](https://stackoverflow.com/questions/13694654/specifying-column-name-in-a-references-migration)
+2. [See guide to adding a reference with different column name for the reference](http://codkal.com/how-rename-database-column-rails-5-migration/)
