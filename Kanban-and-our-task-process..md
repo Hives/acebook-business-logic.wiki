@@ -8,7 +8,6 @@ Building Acebook involved many small steps, each of those steps (aka tasks) were
 4. Blocked
 5. In Review
 6. In Production
-7. On Readme
 
 Each separate step (aka task... or 'card'), is firstly applied to;
 
