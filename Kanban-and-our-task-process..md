@@ -35,7 +35,7 @@ This is where tasks that you are stuck on go, leave your name on it... and a hel
 
 A kind of tricky column... after completing a task (aka card) (and making a pull request to master). The card is moved to In Review by the person working on it. Trello has the feature of attaching a link to the Github pull request to it, thereby making it easier for the reviewer/s (two of the unassociated to task team members) to find this specific pull request. One at a time the reviewers will check the code, the first reviewer will comment in the card, the second reviewer will apply a merge if they are both happy - and then remove the members and move the card to 'in production'. If either of the reviewers are unhappy they will make comments and move the task back to the todo column - so the task owner can make the appropriate changes when they are next free to pick a task. It is good practice in our team when moving a task to the 'in review' column, to review another person's card (if there are any), so that we have a continual flow of reviews and tasks. 
 
-### In production
+### In Production
 
 You are done. Remove your name from the card, forget about it, don't worry about it anymore. Your code passed the tests, your code has been peer reviewed and it has now been deployed. Ps. it's your responsibility to deploy it.. make sure it happens! This was the system we used to a fairly strict criteria, it seemed to work quite well for us as we all enjoyed the project and i think came away with a really great app!
 
