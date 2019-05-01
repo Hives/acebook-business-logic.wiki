@@ -33,11 +33,7 @@ This is where tasks that you are stuck on go, leave your name on it... and a hel
 
 A kind of tricky column... after completing a task (aka card) (and making a pull request to master). The card is moved to In Review by the person working on it. Trello has the feature of attaching a link to the Github pull request to it, thereby making it easier for the reviewer/s (two of the unassociated to task team members) to find this specific pull request. One at a time the reviewers will check the code, the first reviewer will comment in the card, the second reviewer will apply a merge if they are both happy - and then remove the members and move the card to 'in production'. If either of the reviewers are unhappy they will make comments and move the task back to the todo column - so the task owner can make the appropriate changes when they are next free to pick a task. It is good practice in our team when moving a task to the 'in review' column, to review another person's card (if there are any), so that we have a continual flow of reviews and tasks. 
 
-### On Readme
-
-A later introduction to our process, this is a column to ensure that the readme and associated notes (such as this wiki) are up to date.
-
-# The Happy Ending
+# The End
 
 
 
